@@ -1,0 +1,2 @@
+# VRC-YouTube-URL-Converter
+VRChatの動画プレイヤー向けにYouTubeの一時的な直URLを取得する非公式ツールです。詳細・注意事項はREADMEを確認してください。
